@@ -1,0 +1,7 @@
+## Front Row Studio OS v1.1.7 — Real Audio/Video, 8-Cam Multiviewer & Split Host/Producer Link Wizards
+
+- **Real Live VU Meters & Audio Scope (Zero Fake Animation):** Removed all fake bouncing VU meters and waveforms — meters now stay honestly silent (`-∞ dB`) until real audio enters via Behringer FLOW 8 USB (auto-detected) or incoming WebRTC audio from the Host Laptop.
+- **Zero Static Demo Photos:** Removed static Front Row still images from all monitors and replaced them with live WebRTC `<video>` playback + crisp obsidian broadcast `NO SIGNAL / HDMI X` slates synced to live ATEM tally.
+- **Full 8-Cam Multiviewer Grid:** Clicking **8-Cam** (ATEM Extreme ISO) now expands the multiviewer source strip underneath Preview & Program from 4 tiles to **all 8 inputs (`Cam 1`..`In 8`)** in a clean 4×2 grid with live red (`ON AIR`) / green (`NEXT`) tallies.
+- **Role-Specific Host vs. Producer Connection Wizards:** Host Laptop now opens ONLY the emerald **Studio Host Broadcast Setup** (Copy IP + Local ATEM + Start Sending Video + local live video preview); Producer PC opens ONLY the gold **Producer Master Link** (Connect to Host IP + Remote ATEM Extreme ISO control + live incoming video preview + WebRTC handshake readout).
+- **Fixed Cross-Network WebRTC & Station Role Isolation:** Buffered early Tailscale/LAN ICE candidates, added explicit video `.play()`, fixed remote Producer counting across LAN & Tailscale, and prevented Host state from overwriting Producer's local station role.
