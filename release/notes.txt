@@ -1,0 +1,8 @@
+Front Row Studio OS v1.3.1 — Broadcast Standard Color System, Hardware Switcher Polish & Real-Hardware Fixes
+
+- Broadcast Standard Gold -> Red Active States across ALL views, pop-outs & Stream Decks (RECORD, HOLD TO TALK, CUT, AUTO, DSK 1, Wall TV Cue, Live Web HDMI)
+- 12-LED Hardware T-Bar Transition Ladder + active Red handle glow right on the T-bar assembly (zero overlays on Program monitor; redundant "T-BAR" label removed)
+- Authentic Sculpted Hardware Switcher Keycaps (compact 3D beveled ON AIR Red / NEXT Green keycaps) + ATEM Ethernet Live/Standby quick-connect
+- ATEM Auto-Reconnect on Studio Host + 32 KB Chunked WebRTC DataChannel for reliable large PNG Graphics uploads + DSK 1 Fill/Key auto-bind
+- Sharp 12 Mbps 1080p60 Full-Screen Pop-Out Video + Choose Monitor Pop-Out Picker modal
+- Precision ATEM 32-segment LED VU meters (zero bouncing white dots), single clean 16:9 Amanda Wall TV preview, bigger module tabs & full-screen Expand modal for ATEM Mgmt / Graphics / Live Web
