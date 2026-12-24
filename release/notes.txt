@@ -1,0 +1,8 @@
+Front Row Studio OS v1.3.0 — Pro Broadcast Overhaul
+
+- Native ATEM Management & 1-Click Force Multiview Layout: Saved hardware profiles for both Amanda's ATEM Mini Pro ISO (4-In, 1x USB-C SSD ISO, 1x HDMI Multiview) and David's ATEM Mini Extreme ISO (8-In, 2x USB-C, 2x HDMI). Force ATEM Multiview layout, route individual Multiview windows, control Aux/HDMI outputs, view/toggle ISO Recording & disk telemetry, and fire DSK 1/2 — zero ATEM Software Control needed on Studio Host.
+- Private Producer Graphics & Lower-Thirds -> Remote ATEM Media Pool: Upload PNG/JPG graphics (or build instant transparent Obsidian & Gold Lower-Thirds) backed by private Dropbox folder /FrontRow_Private_Graphics, upload straight to remote ATEM Media Pool Slots 1-20, and fire DSK 1 ON/OFF AIR with 1-click auto-hide macros.
+- Remote Live Web Presenter -> Studio Host HDMI into ATEM: Open a clean, borderless 1080p browser window on Studio Host HDMI, load any URL, scroll, zoom, navigate, and punch it live on the ATEM remotely.
+- True Real-Time PCM Oscilloscope + 32-Band FFT RTA + Stereo Phase Correlation docked right beside the Audio Mixer (zero fake sine-wave animations).
+- Strict 16:9 Zero-Stretch Monitors centered prominently in the console + Fixed-Width Tabular Telemetry Indicators (zero jitter/resizing on double-digit ms).
+- Zero Cartoon Emojis Anywhere: Replaced all emojis across menus, buttons, and modals with crisp 1.75px monochrome/gold broadcast hardware SVG icons.
