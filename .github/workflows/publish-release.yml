@@ -1,0 +1,36 @@
+name: Publish Public Release Assets
+
+on:
+  push:
+    branches:
+      - release-staging
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout staging binaries
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Publish GitHub Release with Native Token
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG=$(cat release/tag.txt | tr -d '\r\n')
+          TITLE="Front Row Studio OS ${TAG}"
+          echo "Publishing public release ${TAG}..."
+          gh release delete "${TAG}" --yes || true
+          git tag -f "${TAG}"
+          git push -f origin "${TAG}"
+          gh release create "${TAG}" \
+            --title "${TITLE}" \
+            --notes-file release/notes.txt \
+            release/FrontRowStudio-Setup-*.exe \
+            release/FrontRowStudio-Setup-*.exe.blockmap \
+            release/latest.yml
+          echo "PUBLIC RELEASE ${TAG} LIVE!"

@@ -1,0 +1,5 @@
+Front Row Studio OS v1.3.3
+- Studio Host: 1-Click "▶ SEND TO PRODUCER" top-bar button (activates Privacy Shield, Cross-Building P2P Link, ATEM scan/connect & Live Video + Audio in one click; Link Setup pop-up right beside it)
+- Virtual Multiview Slicer Switching & Live Lower-Third Overlay on Master Console, Pop-Outs & 50" Wall TV even over USB-C alone before ATEM Ethernet is plugged in
+- Amanda's 50" Wall TV: Huge 15-ft readable Welcome/Cue/Countdown graphics + clean sliced Program output (no longer stuck on full Multiview)
+- Zero-Scroll ATEM Management expanded console
