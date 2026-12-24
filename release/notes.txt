@@ -1,0 +1,4 @@
+## Front Row Studio OS v1.1.8 — Zero-Flash Commercial Obsidian Launch
+
+- **Eliminated Windows Half-Screen White Startup Box:** Pre-sized the main Electron window directly to the primary monitor's exact full `workArea` before reveal, switched the launch splash to solid opaque `#09090B` obsidian, waited for both `ready-to-show` and `did-finish-load` before revealing, and injected critical dark CSS into `index.html`.
+- Includes all `v1.1.7` upgrades: real live VU meters, zero demo stills, full 8-Cam ATEM Extreme ISO multiviewer grid, separated Host vs. Producer link wizards, and hardened cross-network WebRTC video.
