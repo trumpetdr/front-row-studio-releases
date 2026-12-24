@@ -1,0 +1,8 @@
+Front Row Studio OS v1.3.2 — Audio Routing, Discrete VU Meters, Dropbox+P2P Graphics, Classic Broadcast T-Bar & Zero-Scroll Setup
+
+- True Discrete Per-Channel VU Meters: Removed stereo channel mirroring; Master Bus L/R & Real-Time Scope meter incoming WebRTC stereo while individual channel strips show ONLY true discrete Host channels (unused Focusrite/FLOW 8 inputs stay dead-flat silent)
+- Fixed Producer Audio Playback Back From Studio Host: Independent Host video & audio capture (Focusrite/FLOW 8/ATEM auto-detected), DOM-mounted audio-only Producer Monitor sink, stale setSinkId auto-recovery, and 1-click TEST chime
+- Separate Room Speaker (Mon 1, Rec-Locked) & Private Earpiece / Headphones (Mon 2, Live Anytime) Talkback Outputs on Studio Host with 1-click Test chimes — auto-switches when Producer toggles Speaker vs Earpiece
+- Hybrid Dropbox Backup + Instant P2P Graphics Deck: Reads official Windows Dropbox info.json to save in Dropbox\FrontRow_Private_Graphics while spitting PNGs directly P2P to ATEM Media Pool, plus 1-click CLEAR SLOT & delete
+- Classic Heavy-Duty Broadcast Mechanical T-Bar (matte anodized cast-aluminum handle with tactile grip ribs & etched steel scale)
+- Zero-Scroll 3-Column Settings Console & Removed Lower-Right Floating Action Toasts
