@@ -1,0 +1,7 @@
+## Front Row Studio OS v1.1.5 — 2-PC Link Wizard, Station Role Lock, Fixed Stream Deck USB LCDs, Fat Master Fader & Wall TV Countdown
+
+- **2-PC Sub-100ms Connection Wizard & Station Role Lock:** First-launch Producer vs. Amanda Host station selector (hides Master Console on Amanda's PC), big top-bar **🔗 Link Studio PC** live status button, automatic WebRTC offer renegotiation across networks, and auto-selection of Blackmagic/ATEM USB-C capture devices.
+- **Fixed Direct-USB Stream Deck LCD Rendering + Multi-Menus + Model Previewing:** Synchronous per-key canvas snapshots + wake/reset command + Gen 1 Original (0x0060) BMP support alongside MK.2/V2/Neo/Plus/Mini/XL, 4 multi-page menus on every model, and independent model previewing while USB stays live.
+- **Smooth Animated AUTO MIX / DIP Transitions + Full-Height Transition Keys + Zero Switcher Black Void:** T-Bar glides smoothly on AUTO while ON AIR visibly crossfades (MIX) or dips to black (DIP); tight zero-void Video Switcher; **Fat Gold Master Fader** right beside stereo L/R VU meters.
+- **Bigger Amanda's 50" Wall TV with Live Visual Preview + 3-2-1 Record Countdown:** Compact Audio Scope (30%) + expanded Wall TV panel (70%) showing a live miniature TV preview, real backlit `MULTIVIEW / PROGRAM / WELCOME` hardware keys, and automatic `3... 2... 1... ON AIR` countdown on Record.
+- **Fixed `🔍 Identify All Monitors` for Windows Multi-DPI + Huge Readable Settings & Monitors Modals.**
