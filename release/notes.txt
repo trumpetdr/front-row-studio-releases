@@ -1,0 +1,6 @@
+Front Row Studio OS v1.2.2 — Monitor Speakers, Talkback Mic Selector & GPU ATEM Multiview Auto-Slicer
+
+- Producer Monitor Speakers Bus: Dedicated audio output with Windows speaker/headphone/interface selector (setSinkId), Volume slider, Mute, and Dim (-20 dB) so you hear the incoming studio mix live.
+- Talkback Microphone Selector & Live Bidirectional Return Voice: Pick your webcam mic or sound module mic, verify live mic level, and speak directly to Studio Host speaker/earpiece via zero-delay WebRTC PTT (with automatic REC-LOCK protection).
+- GPU ATEM Multiview Auto-Slicer: 1-click switch between PGM Only, 4-Cam Slice (ATEM 10-View), 8-Cam Slice (ATEM 13-View), Raw Full Multiview, and Swap PVW/PGM across the Master Console and Pop-Out monitors.
+- Studio Host Audio Routing: Pick which audio input (FLOW 8 / ATEM) embeds in the live feed and which Studio Host output plays Producer Talkback.
