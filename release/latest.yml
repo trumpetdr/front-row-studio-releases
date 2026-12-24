@@ -1,0 +1,8 @@
+version: 1.2.0
+files:
+  - url: FrontRowStudio-Setup-1.2.0.exe
+    sha512: owxAmdzZinEjQimGuTOT/gS5fqWSjYU5TlitvsueMbgflXkFZ/UYLYKChKzSocU1S3JVWAGsvGkDckdETP/Ncw==
+    size: 89913284
+path: FrontRowStudio-Setup-1.2.0.exe
+sha512: owxAmdzZinEjQimGuTOT/gS5fqWSjYU5TlitvsueMbgflXkFZ/UYLYKChKzSocU1S3JVWAGsvGkDckdETP/Ncw==
+releaseDate: '2026-12-24T21:12:10.516Z'

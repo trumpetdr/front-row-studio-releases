@@ -1,0 +1,8 @@
+## Front Row Studio OS v1.2.0 — Instant Stream Deck Switching, Zero-IP Auto-Discovery & Zero-Flash Launch
+
+- **Lightning-Fast Stream Deck Page Switching (<35ms):** Replaced the slow serial USB queue with a pre-encoded icon byte cache, parallel encoding, instant stale-frame cancellation on page flips, and a dirty-checked Stream Deck + Touch Strip that never builds a USB backlog.
+- **Zero-IP 4-Layer Studio Auto-Discovery (Dropbox / Google Drive + Tailscale + LAN + ATEM mDNS):**
+  - Studio Host automatically publishes `_studio_host_beacon.json` to your synced **Dropbox / Google Drive** folder (and marks itself offline on window close for privacy!), broadcasts on LAN UDP `4181`, and serves `/api/beacon` over Tailscale.
+  - Producer PC automatically discovers & connects to Studio Host with **zero IP typing**, and Studio Host automatically finds Blackmagic ATEM switchers via mDNS `_blackmagic._tcp.local` + UDP `9910`.
+- **Studio Host Wording:** Replaced "Laptop" references with **Studio Host** across all connection wizards and settings.
+- **Zero-Flash Commercial Startup:** Eliminated the Windows half-screen white startup box by pre-sizing to the full monitor `workArea`, making the launch splash solid obsidian `#09090B`, and waiting for painted reveal.
