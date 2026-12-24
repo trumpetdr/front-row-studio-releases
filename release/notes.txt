@@ -1,0 +1,5 @@
+## Front Row Studio OS v1.1.6 — Built-In Interactive Signal Routing Diagram & 6-Stage Live Hardware Testing Protocol
+
+- **🔌 Wiring & Test Lab (Built Right Into Top Bar):**
+  - **Interactive Color-Coded Signal Routing Diagram:** Switch between **Today’s 2-PC Test Bench (ATEM Extreme ISO + FLOW 8)** and **Amanda’s Final 2027 Home Studio Rig**. Click any piece of gear to inspect exact cables, ports, and setup tips, with live green connection lights on active devices.
+  - **Guided 6-Stage Hardware Testing Protocol Wizard:** Live step-by-step pass/fail bench verification for 2-PC Tailscale Link, ATEM Animated Auto Mix, Sub-100ms WebRTC Video, FLOW 8 MIDI + Real dBFS VU, Direct USB Stream Deck LCDs, and Dual Watchdog + 50" Wall TV 3-2-1 Countdown, complete with a Readiness Score and Live Diagnostic Log.
