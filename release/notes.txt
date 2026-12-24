@@ -1,0 +1,5 @@
+Front Row Studio OS v1.2.1 — Zero-IP Cross-Building Direct Internet P2P
+
+- Cross-Building Direct Internet Link (Zero IPs, Zero Tailscale, Zero Same-Wi-Fi): Studio Host and Producer Master automatically connect across two different buildings/networks using the pre-matched Studio Code (FRONTROW-AMANDA-2027) over WebRTC RTCDataChannel + 1080p MediaStream.
+- Live ATEM Switching & FLOW 8 Remote Control over Internet P2P: Studio Host auto-discovers its local ATEM and shares live switcher/audio state directly with the remote Producer PC while preserving Amanda's Hard Privacy Shield (terminates all connections immediately on Privacy Lock or window close).
+- Clean Studio Host & Producer Connection Wizards: Removed all "same Wi-Fi" and manual IP prompts.

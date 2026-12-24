@@ -1,0 +1,8 @@
+version: 1.2.1
+files:
+  - url: FrontRowStudio-Setup-1.2.1.exe
+    sha512: dkCk1U/jx2rDDSyA9lh8xTpP+P2gq87z0xnmt8i9fuegmtt1gf6l5Dsc8LahKQLG2ElE9uoIBt1awCsvP+bzyg==
+    size: 90326532
+path: FrontRowStudio-Setup-1.2.1.exe
+sha512: dkCk1U/jx2rDDSyA9lh8xTpP+P2gq87z0xnmt8i9fuegmtt1gf6l5Dsc8LahKQLG2ElE9uoIBt1awCsvP+bzyg==
+releaseDate: '2026-12-24T21:30:15.306Z'
