@@ -1,0 +1,5 @@
+## Front Row Studio OS v1.1.3 — Commercial Branded Build & Ultrawide Pro Console
+
+- **Ultrawide & 16:9 Broadcast Proportions:** True 16:9 non-cropping Preview & Program monitors (zero cropped heads!), integrated right Audio Scope & 50" Wall TV wing, chunky 3D sculpted SSL faders, human-proportioned Talkback, tall backlit ATEM crosspoint keys, and dedicated full-height machined aluminum T-Bar bay.
+- **Commercial Branded Installer & Launch Splash Screen:** Custom obsidian-gold Windows NSIS installer sidebar & header artwork plus borderless animated *Front Row with Amanda* launch splash screen.
+- **Zero-Login Built-In Auto-Updater:** Future updates download automatically in the background and install with 1 click right inside the app.
