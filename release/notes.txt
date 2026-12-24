@@ -1,0 +1,8 @@
+## Front Row Studio OS v1.1.4 — Direct USB Stream Deck (+/15/Mini/XL), Locked Hardware Sizes, Pop-Out Modules & Identify Monitors
+
+- **Direct Plug-and-Play USB Stream Deck Engine (Zero Companion / Zero Elgato App):** Built-in WebHID driver + new top-bar **Stream Deck** tab supporting **Stream Deck + (8 LCD keys, 4 physical rotary knobs, live animated 800×100 VU-meter touch strip)**, **15-Key (MK.2/V2)**, **Mini (6-Key)**, and **XL (32-Key)** with both **David (Producer)** and **Amanda (Host)** profiles.
+- **Locked Physical Hardware Proportions:** Buttons, faders, Talkback, and transition keys keep the exact same physical size when moving between ultrawide and standard monitors.
+- **Sculpted 3D Aluminum T-Bar + Balanced Transition Keys:** Real T-shaped metallic handle with rail ticks and proportional `MIX`, `DIP`, `CUT`, and `AUTO` keys.
+- **Editable 50" Wall TV Cue Composer:** Type custom messages or tap preset chips, hit **Send to TV**, then hit **Back to Program / Multiview** to snap Amanda's 50" TV right back.
+- **Detachable Full-Screen Pop-Out Modules + Identify All Monitors:** Click **↗ Pop Out** (or drag any rack header out) to open Audio Mixer, Audio Scope, Switcher, Wall TV, or Clean Feeds on any monitor, plus giant numbered **🔍 Identify All Monitors** overlays across all displays.
+- **Fixed Host, Tablet, Phone & 50" TV Views + Large Commercial Modals:** Proper proportions across every role view and spacious, easy-to-read **Monitors** and **Settings** dialogs.
