@@ -1,0 +1,6 @@
+## Front Row Studio OS v1.4.0
+- **Audio Console Speaker & Talkback Device Pickers Fixed**: Replaced flaky Windows native dropdowns with full-screen Broadcast Audio Device Picker modals (with Refresh + loud PCM WAV TEST chime) and fixed dark option styling everywhere.
+- **Audio Mixer Button Clarity**: Relabeled the in-app modal button **Full Audio Mixer** and the separate monitor button **Pop Out** so clicking Mixer opens the mixer instead of the monitor chooser.
+- **ATEM Media Pool Preloader (0ms Instant On-Air Graphics)**: Preload individual stills or click **PRELOAD ALL TO ATEM** before going live, see live `READY` / `LOADING` / `ON AIR` status per still slot, and fire graphics & macros in ~20ms with zero upload lag.
+- **Standalone Pop-Out Graphics & Video Deck**: Dedicated Graphics & Video workstation with live 16:9 Lower-Third & Title Slate Studio, visual ATEM Media Pool Still Bank, and unified 1080p60 Video & Alpha-Channel Clip Server — works inline or popped out full-screen on another monitor.
+- **Fully Editable, Drag-Reorderable, Resizable & Drag-to-Monitor Broadcast Wall**: Drag tiles to reorder, toggle `1x` / `2x` locked-16:9 sizing, adjust top/wall split height, and drag ANY Broadcast Wall tile directly onto another monitor (or click `Pop`) to view it full-screen while keeping your Broadcast Wall intact.
