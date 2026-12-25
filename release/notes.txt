@@ -1,0 +1,4 @@
+Front Row Studio OS v1.3.5
+- Unified ATEM MultiViewer <-> GPU Slicer Engine: True 16-cell 4x4 grid support for ATEM Mini Extreme ISO (Cells 0=PVW, 2=PGM, 8..11=Cam 1..4, 12..15=Cam 5..8) AND 10-cell support for Amanda's ATEM Mini Pro ISO (Cells 0..1=PVW/PGM, 2..5=Cam 1..4)
+- Dynamic Live GPU Slicer Coordinate Tracking: GPU Slicer reads live ATEM multiviewWindows & layout bitmask so switching profiles (4-Cam vs 8-Cam) or changing any MV Box dropdown keeps ATEM hardware & GPU Slicer 100% locked together
+- Unmistakable ATEM Connect Status Banner: Live CONNECTING / CONNECTED / ERROR states with 5.5s timeout diagnostic & auto-fill of discovered ATEM IPs (e.g. 172.30.18.66)
