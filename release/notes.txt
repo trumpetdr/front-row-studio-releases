@@ -1,0 +1,6 @@
+Front Row Studio OS v1.3.4
+- Fixed Producer Speaker TEST Chime & Incoming Studio Audio RX on Focusrite / Line Out (native AudioContext sinkId + fresh MediaStream snapshots when WebRTC audio tracks arrive + FLOW 8 / Focusrite mic auto-priority)
+- Sleek Obsidian & Titanium Broadcast Console Keys (removed yellow/gold buttons across Hold to Talk, CUT, AUTO, MIX/DIP, DSK, RECORD, and Wall TV)
+- Big Zero-Scroll "FLOW 8 Preamp Gain & ATEM Fairlight Audio" Pop-Up Console + inline FLOW 8 Gain sliders (-10..+60 dB) + ATEM Fairlight input gain/fader/master control for clean ATEM ISO recordings
+- Dense ATEM Switcher Bay (filled dead black space with ATEM Mix Rate, ATEM Mic 1/Master Trim, DSK 1 AUTO/TIE, FTB, ISO REC, Cam Focus, and Short Marker)
+- Includes all v1.3.3 upgrades: 1-Click Studio Host "▶ SEND TO PRODUCER" top-bar launch button, Virtual Multiview Slicer Switching & Live Lower-Third Overlay, Huge 50" Wall TV Graphics & Sliced Program Mode, and Zero-Scroll ATEM Mgmt
