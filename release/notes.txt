@@ -1,0 +1,6 @@
+## Front Row Studio OS v1.5.2 — Switchable Layout A & Layout C, True PGM Only & 100% Matched Stream Deck Keycaps
+
+- **Instant 1-Click `[ Layout A | Layout C ]` Master Console Switcher:** Switch anytime between **Layout A** (Symmetric 3-Column Master Desk) and **Layout C** (Cinema Wall + Twin Wing Pods & Compact Lower Strip) — zero automatic layout jumping between Ultrawide and 16:9 monitors.
+- **Exact Broadcast Hardware Styling:** Sculpted brushed-hardware `.deck-key` keycaps, tall red `ON AIR` & green `NEXT` switcher bays, **big classic mechanical T-Bar** with 12-LED ladder, separate **Show Macros & GFX** window with independent **Pop-Out**, and **short right-side SSL faders** with chunky metallic fader caps & champagne-gold Master cap (RTA scope removed).
+- **Fixed True `PGM Only` View:** Displays a single full-size 16:9 Program monitor with zero Preview or multiview tiles, with 1-click `Source: ATEM MV→PGM / Raw PGM` toggle.
+- **100% Matched Stream Deck LCD Keycaps:** Stream Deck MK.2, Mini, XL, and Plus LCD buttons and dial zones now visually match the exact on-screen hardware keycaps.
