@@ -1,0 +1,8 @@
+# Front Row Studio OS v1.5.0 — Podcast Studio Pro + Dropbox Media Vault & DaVinci Resolve Pipeline
+
+- **Podcast Studio Pro (48kHz Recorder + Broadcast Audio Editor):** Built-in lossless 48kHz stereo PCM podcast recorder (standalone or linked with ATEM Video REC), interactive zoomable waveform editor (Trim, 18ms crossfaded Ripple Cut, Sync-Safe Cough Mute, Fade In/Out, Auto-Trim Dead Air, Chapter Markers, Undo/Redo), instant A/B Original vs Mastered compare, and real-time Broadcast Mastering Rack (4 podcast presets, HPF Rumble Cut, Room Noise Gate, 3-Band Voice EQ, De-Esser, Tube Warmth, Vocal Leveler, -16/-14 LUFS Normalization & -1.0 dBTP Brickwall Limiter).
+- **Deep Dropbox Media Vault & Automatic ATEM DaVinci Resolve (`.drp`) Sync:** Automatically copies the full ATEM SSD recording folder (`.drp` project + `Video ISO Files/` + `Audio Source Files/` + Program `.mp4`) + raw WAVs straight into `Dropbox/FrontRow_Studio_Vault/Episodes/` when recording stops, with in-app video playback and 1-click Resolve launch.
+- **Lossless Mastered Audio-to-Video Marry:** 1-click lossless FFmpeg video passthrough mux (`-c:v copy`) marrying mastered broadcast audio to Program MP4, plus auto-dropping `MASTERED_BROADCAST_AUDIO_48kHz.wav` directly next to the ATEM `.drp` project.
+- **Podcast & Video Submission Hub:** Generates Show Notes, Chapter Timestamps, valid Apple/Spotify iTunes RSS XML, and YouTube upload descriptions into Dropbox `05_PUBLISHING_PACK/`, with 1-click portal buttons.
+- **Broadcast Wall Labels Toggle (`Labels ON/OFF`):** Hide or show lower-left tile labels across the Broadcast Wall at any time.
+- **Compact Top `LIVE VIDEO` Badge:** Slimmed top green `LIVE VIDEO` indicator to match the lit stripe cleanly.
