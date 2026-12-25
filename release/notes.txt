@@ -1,0 +1,11 @@
+Front Row Studio OS v1.3.8 — Super Broadcast Wall, Show Timer, 0ms Switching & Digital HDMI Audio Bridge
+
+- Flexible Editable Super Broadcast Wall: Customize every wall tile (Cam 1-8, Media Player 1, Media Player 2, Recording/Drives, Audio Meters, Streaming) + 1-click "Push Wall -> ATEM"
+- Mathematically Locked 16:9 Monitors: Zero square scrunching on smaller monitors and zero horizontal stretch on ultrawides
+- Official Broadcast Show Timer above Amanda's 50" Wall TV + 1-click "SHOW ON TV" giant timer overlay on her actual 50" screen
+- Instant ATEM Mini Pro (4-Cam) vs ATEM Mini Extreme (8-Cam) dropdown right next to ATEM LIVE (switches bus, physical ATEM Multiview, Broadcast Wall & GPU slicer in 1 click)
+- 0ms Instant Optimistic Switching + slim P2P state packets (eliminates Producer UI switching lag)
+- Bigger, centered LIVE VIDEO green top bar with larger milliseconds readout on the right
+- Bulletproof PCM WAV audible TEST chime for Focusrite/Windows WASAPI + butter-smooth zero-snap-back gain/fader sliders
+- Distinct FLOW 8 Mic Preamps (Emerald) vs ATEM Fairlight Input Trim & Faders (Cyan) + 24-Bit Digital Audio Bridge (FLOW 8 USB -> ATEM HDMI 4 Audio)
+- 1-Click Field Gear Hub Ethernet Mode (192.168.10.50, No Gateway) & Auto DHCP inside ATEM Mgmt
