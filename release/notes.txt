@@ -1,0 +1,6 @@
+## Front Row Studio OS v1.4.2
+- **Amanda's 50" Wall TV Moved Far Left Over Audio Mixer**: Compact left column with zero wasted vertical gaps between Broadcast Show Timer, 16:9 Wall TV preview, Multiview/Program/Welcome buttons, and Cue composer.
+- **Bigger True 16:9 Broadcast Wall**: Shorter lower console (`296px`) and compact far-left Wall TV give the unified 16:9 Broadcast Wall (2 big flush top + 8 medium bottom) significantly more size on both regular 16:9 monitors and ultrawides.
+- **Compact Audio Console & Talkback**: Tightened channel strips, shrunk Master fader horizontally, compacted RTA Scope & Monitor Speakers, and sized Talkback / Hold-to-Talk down cleanly.
+- **Unified Switcher & Macro Keycaps + Compact Transition Bay**: Switcher inputs and Show Macros now use the exact same `66x48` sculpted hardware keycap size and style on the same two rows, paired with a sleeker `218px` Transition / T-Bar bay.
+- **Low-Latency Sharp-1080p Transport**: Disabled Electron `backgroundThrottling`, added DataChannel backpressure guards so VU meters never block PING/PONG or camera cuts, removed the forced 4.5 Mbps Wi-Fi bufferbloat floor, and tuned to crisp 1080p30 up to 10 Mbps (ATEM local ISO recordings remain untouched at full hardware quality).
