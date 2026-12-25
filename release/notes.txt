@@ -1,0 +1,9 @@
+# Front Row Studio OS v1.5.1 — Audio, Low-Latency, Stream Deck & Full-Height Ultrawide Wall Fixes
+
+- **Fixed Producer Speaker Audio & Test Chime + Native Dropdowns:** Live Studio audio and the 3-note Broadcast Test Chime now route directly through Chromium's native Windows WASAPI `<audio>` pipeline (eliminating the Chromium WebRTC-in-AudioContext silent bug), and Speaker / Talkback Mic selection is back to clean old-fashioned native dropdowns right in the Audio Console.
+- **Eliminated 562ms–3,702ms Video Latency Spikes:** Removed forced SDP `x-google-min-bitrate` / `x-google-start-bitrate` floors that saturated Wi-Fi/ISP upload queues, locking sustainable sharp 1080p30 at 4.5 Mbps with strict DataChannel meter pacing so latency stays crisp and tight.
+- **Bulletproof Direct-USB Stream Deck Auto-Connect & Recovery:** Automatically re-claims Elgato Stream Deck HID devices silently after app updates/restarts, selects the exact Stream Deck control HID interface, paces Stream Deck + touch strip updates to prevent input starvation, and auto-recovers from stale USB handles.
+- **Strategic Bigger 16:9 Broadcast Wall + Tight Switcher & Separated Labeled Macros:**
+  - **Automatic Full-Height Ultrawide Mode:** On ultrawide monitors, the 16:9 Broadcast Wall spans full top-to-bottom height on the right (2x–2.5x larger!), while Amanda's TV + Audio Console + Tight Switcher + Compact Transition stack cleanly on the left (plus a 1-click `Desk: Ultrawide / 16:9` toggle and `Pop Wall` button).
+  - **Standard 16:9 Monitors & Laptops:** Shorter lower console gives a noticeably taller/wider 16:9 Broadcast Wall.
+  - **Separated & Labeled Switcher vs Macros:** `CAMERA SWITCHER` and `SHOW MACROS & GFX` are now clearly separated with distinct group headers, tightly sized around the 8 buttons with zero wasted empty width, paired with a smaller proportional Transition bay.
