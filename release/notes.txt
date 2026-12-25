@@ -1,0 +1,5 @@
+Front Row Studio OS v1.3.6
+- Fixed mDNS self-loopback false-positive bug (stopped listing local PC IP like 172.30.18.66 as a fake ATEM)
+- Full-Subnet UDP 9910 Blackmagic ATEM Auto-Scanner: finds real ATEM hardware in <1s even on an offline travel Ethernet hub while laptop stays on separate Wi-Fi/hotspot
+- ATEM Mgmt, Graphics, and Live Web tabs now open directly as big zero-scroll pop-up consoles (never squished in the lower switcher box)
+- Added live version badge (v1.3.6) in the top header bar and coordinated 4-Cam / 8-Cam switcher profile + GPU Slicer locking
