@@ -1,0 +1,6 @@
+Front Row Studio OS v1.3.9 — Show Macros Pad, Built-In 1080p60 ATEM Video Clip Server & Alpha Key Overlay Playback
+
+- 4-Cam Inline Show Macros Pad (fills blank space beside the 4-Cam switches): 1-click AMANDA L3, GUEST L3, TITLE SLATE, PLAY CLIP, SHOW INTRO, 2-SHOT MIX, WRAP+TV, and CLEAR ALL — uploads real 1080p graphics straight into ATEM Media Pool + fires DSK 1 live on ATEM & Amanda's 50" TV
+- Built-In 1080p60 Studio Video Clip Server / DDR (Macros & Clips tab): Plays .mp4 / .mov / .webm intros, promos, commercials & B-roll full-screen with digital audio straight out Studio Host HDMI into ATEM Input 4, with auto-return to Cam 1 on clip end
+- Alpha-Channel Key Matte Playback: Full Video, Alpha Chroma (Green #00FF00), and Alpha Luma (Black #000000) modes for keying transparent animated lower thirds, logos & stingers right over live cameras via ATEM Upstream Keyer
+- Includes all v1.3.8 upgrades: Flexible Editable Super Broadcast Wall, Locked 16:9 Monitors, Official Broadcast Show Timer + 50" TV Overlay, Instant 4-Cam/8-Cam ATEM Dropdown, 0ms Switching, Bigger LIVE VIDEO + ms Bar, Audible PCM WAV TEST Chime, Smooth Sliders, 24-Bit Digital HDMI Audio Bridge & 1-Click Field Gear Hub Ethernet
