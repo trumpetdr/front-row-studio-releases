@@ -1,0 +1,7 @@
+Front Row Studio OS v1.6.1 — Zero-Glitch Real-Time AudioWorklet + 24-Bit Streaming Multitrack Broadcast DAW Recorder
+
+- Replaces legacy main-thread ScriptProcessorNode with a dedicated OS real-time audio-thread AudioWorkletProcessor (eliminating audio pops/clicks during React renders, GC pauses, and 1080p WebRTC decoding)
+- Captures at each USB interface's exact native hardware sample rate (eliminating forced-48kHz software resampling drift pops)
+- True 1-to-8 track multitrack recording supporting discrete multi-channel USB interfaces (In 1..8, Stereo pairs) AND multi-device recording simultaneously
+- Real-time binary IPC streaming directly to isolated 24-bit PCM WAV files per track + synchronized Stereo Master Mixdown with 4-second crash-proof RIFF/data header checkpoints
+- Sleek dark broadcast DAW console with 60fps canvas scrolling waveforms & segmented LED meters (zero React re-renders during recording), live dropout telemetry, click-to-seek multitrack stem playback (Mute/Solo/Trim/Pan), and 1-click send to the -16 LUFS Podcast Mastering Editor
