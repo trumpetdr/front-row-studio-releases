@@ -1,0 +1,7 @@
+Front Row Studio OS v1.6.3 — Broadcast Multiview Wall & Layout C Console Polish
+
+- Always-visible "Force ATEM MV" button on the Broadcast Multiview Wall (automatically detects and flashes amber if remote ATEM HDMI Out 1 drifts off Multi View, and 1-click restores HDMI Out 1 -> Multi View 9001 + Program-Top layout + GPU slicer lock)
+- Clear labeled "ATEM Mgmt" button in the Broadcast Multiview Wall header
+- Fixed Layout C T-bar alignment (dead-center milled slot, handle, and stainless collar + symmetric ticks + smooth setPointerCapture vertical drag + accurate 0–100% LED dot ladder + zero overflow)
+- Layout C Amanda 50" TV & Show Timer pod widened and redesigned with Broadcast Show Timer pinned at the very top and bigger tactile hardware buttons
+- Inline Broadcast Mini-Macro & Cue Builder right inside the Cues section ("+ New" / "Edit") with matching sculpted LED broadcast hardware keys supporting custom Wall TV cues + ATEM/Studio actions
