@@ -1,0 +1,7 @@
+Front Row Studio OS v1.8.3 — Zero-Hang Windows Performance Overhaul:
+- Eliminated synchronous Windows main-thread stalls on Dropbox / Google Drive (G:\My Drive) / OneDrive by converting cloud beacon discovery to 100% non-blocking async fs.promises
+- Stopped background Tailscale process spawn storms and redundant 254-IP ATEM UDP floods when already connected; cached Windows networkInterfaces lookups
+- Deduplicated multi-megabyte graphicsLibrary base64 PNGs across Electron IPC and WebSocket broadcasts (1,000x smaller state updates + skipped duplicate WS traffic on local signaling socket)
+- Added fast-path 1920x1080 ATEM still decoding (skips unnecessary Lanczos resize on main thread)
+- Eliminated 60x/sec idle full-app React re-render storm with change-guarded audio/talkback/SMPTE meter updates
+- Added GPU paint containment (contain: layout style) on Hyper-Real HW Spec broadcast buttons while preserving the exact CNC-milled polycarbonate look
