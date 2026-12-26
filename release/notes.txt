@@ -1,0 +1,7 @@
+Front Row Studio OS v1.7.0 — Live Broadcast Titler & Show Auto-Fill Studio
+
+- Full Live Broadcast Titler Studio with live 1920x1080 broadcast preview, ATEM Still preloading, and instant sync to all Show Macro buttons
+- Edit Show Title Card (Line 1, Episode/Guest Line 2, Footer Credit, Accent Color) — pressing TITLE always fires your latest edited card into ATEM Still #3
+- Live Lower-Third Editor for Amanda L3 (Still #1), Guest 1 L3 (Still #2), and NEW Guest 2 L3 (Still #4) — right-click any macro button on the console to jump straight into editing it
+- NEW Live On-Air Website / URL / Mention Callout Banner (Still #5) — type any website/handle mid-interview and press Enter to pop it live on Program & Amanda's 50" TV, with 1-click Recent Mentions recall
+- Top-Bar Live Show Setup & Auto-Fill Pill (EP #, Guest 1, Guest 2, Welcome Heading) — auto-fills Title Card, Guest 1 & 2 Lower Thirds, ATEM filename, and updates Amanda's 50" Welcome Screen in real time
