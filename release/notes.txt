@@ -1,0 +1,1 @@
+Front Row Studio OS v1.5.5 — Native Blackmagic ATEM Mini Pro ISO / Extreme ISO USB-C SSD Ethernet FTP Auto-Ingest Engine (.drp Resolve Project + Program + All Camera ISOs -> Dropbox Vault, PASV/LIST + 250 OK quirk handling, live transfer progress, skip-already-synced verification, and remote SSD cleanup).
