@@ -1,0 +1,5 @@
+Front Row Studio OS v1.8.0
+- Full-Screen Broadcast Titler Pro (CG Studio): dedicated top-bar Titler Studio tab + 1-click Pop Out to 2nd Screen.
+- 10 ATEM Still slots (Amanda L3, Guest 1/2 L3, Show Title Card with Amanda's real logo, Live URL with offline scannable QR code, Topic/Chyron bar, Quote card, Live Webpage Screenshot Insert, Image/Photo Insert, Corner Brand Bug) + Episode Rundown bin.
+- Real-Time ATEM Media Player 1 live loading & bi-directional READY / UPLOADING / ON AIR status LEDs on both Titler and Master Console Switcher.
+- Live ATEM USB-C SSD File Explorer inside ATEM Mgmt -> Recording & SSD with real-time folder browsing, native Windows Drag-to-Desktop, and 1-click Copy to Desktop.
