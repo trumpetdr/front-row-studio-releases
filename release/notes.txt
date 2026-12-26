@@ -1,0 +1,4 @@
+Front Row Studio OS v1.7.1
+- Force ATEM MV now switches BOTH HDMI Out 1 and USB-C Webcam Out (ATEM 9.5+) to Multi View.
+- Redesigned ATEM Management modal mirroring Blackmagic ATEM Software Control with large readable menus and visual Multi View layout editor.
+- Moved ATEM Mgmt button with live connection status dot to the very right of the top navigation bar.
