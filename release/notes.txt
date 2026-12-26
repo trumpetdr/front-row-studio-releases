@@ -1,0 +1,4 @@
+Front Row Studio OS v1.8.2:
+- Antigravity Hyper-Real HW Spec Broadcast Buttons globally: deep CNC-milled anodized aluminum recess wells (.sw-socket), smoked polycarbonate micro-textured resting keycaps (.sw-idle), and glowing translucent LED tally states (Preview Green #00e676, Program Red #ff2a2a, Key/Aux Amber #ffca28) with crisp dark laser-etched legends
+- Broadcast Titler Pro: Built-in Live ATEM Video Switcher Bar (PGM 1-4/8, PVW 1-4/8, MIX, DIP, CUT, AUTO, FTB) right inside the Titler so you can switch cameras live from the Titler window or 2nd monitor
+- Stream Deck Studio: 1:1 visual parity with the Hyper-Real HW Spec keycap palette
