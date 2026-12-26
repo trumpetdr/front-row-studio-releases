@@ -1,0 +1,3 @@
+Front Row Studio OS v1.7.2
+- Live ATEM USB-C SSD File Explorer inside ATEM Mgmt -> Recording & SSD
+- Native Windows Drag-to-Desktop & 1-click Copy to Desktop for ATEM SSD files and folders
