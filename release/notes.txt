@@ -1,0 +1,8 @@
+Front Row Studio OS v1.8.1:
+- Broadcast Titler Pro: Direct on-canvas drag & 4-corner resize for every graphic & Amanda's logo (with magnetic center/title-safe snapping & arrow-key nudge)
+- Broadcast Titler Pro: Load MP1 & Load MP2 buttons (plus header MP1/MP2 live status) for dual Media Player workflows
+- Broadcast Titler Pro: Genuine ISO-18004 scannable QR codes on Live Website / Mention banners
+- ATEM Management: Authentic Blackmagic Labels & Input Names submenu (edit Long Name + 4-char Short Name on ATEM hardware, synced to Master Switcher buttons)
+- ATEM SSD FTP Explorer: Fixed direct drag-to-Windows-Desktop for remote FTP files & folders
+- Header & Show Setup: Bigger upper-left Show Info button opening a large, high-readability Show Setup Pop-Up Modal
+- Master Console: Layout A bold red 7-segment LED Show Timer, fixed button widths (zero jumping), GFX 1-5 / 6-10 macro bank toggle, and Technical Director keyboard hotkeys
