@@ -1,0 +1,6 @@
+Front Row Studio OS v1.8.5 — Bulletproof Producer Audio Return + Frame-Accurate A/V Lip-Sync:
+- Fixed Studio Host audio capture priority so FLOW 8, Focusrite, and Blackmagic ATEM USB Audio are NEVER skipped in favor of random PC mics.
+- Broadcast 48kHz Stereo Opus audio SDP (128kbps, usedtx=0) so Producer audio never drops during quiet speech.
+- Locked matched 60ms WebRTC playoutDelayHint across BOTH audio and video receivers + eliminated LiveVideoPlayer decoder resets on audio updates.
+- Built-in Hardware A/V Lip-Sync Delay Engine (0-350ms DelayNode on local Host audio, 0ms auto for ATEM USB Audio, 80ms default for FLOW 8 / Focusrite) with live SYNC +/- ms adjuster right on the Producer Monitor Speakers bar.
+- Live Producer RX Audio Signal Bar + onunmute auto-play guard + zero-drop live Host audio device hot-swap.
