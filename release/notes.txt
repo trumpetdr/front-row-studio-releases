@@ -1,0 +1,1 @@
+Front Row Studio OS v1.8.17 — Fix FLOW 8 dropdown snap-back, React.memo SHOW PC USB bar, full Direct LAN WebSocket audio bridge & FLOW 8 VU relay, and zero-Windows-settings auto-grab.
