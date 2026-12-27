@@ -1,4 +1,1 @@
-Front Row Studio OS v1.8.28:
-- Automatic Dropbox Business / Team Space root unlock (Dropbox-API-Path-Root + include_mounted_folders)
-- Resilient top-level folder listing so clicking All Dropbox always shows every root folder
-- Automatic filter/search reset on folder open + 1-click Restore Hidden Clips button
+v1.8.31 — Bulletproof Dropbox folder browsing (Team Space + Home Root automatic fallback), Media 1 & Media 2 switcher keyer & PGM/PVW controls, lower-right Titler Dropbox Graphics & Logos dock, and far-right larger readable Settings modal.

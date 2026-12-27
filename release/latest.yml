@@ -1,8 +1,8 @@
-version: 1.8.28
+version: 1.8.31
 files:
-  - url: FrontRowStudio-Setup-1.8.28.exe
-    sha512: gbNzHDY+0y+ka2oFTzFwGKsRpjiuwYaFbWfEIw11RnKjcilBxOEWwroxjF0xVhzeO9Q8vZF19Af52ReM8vjTFw==
-    size: 90839496
-path: FrontRowStudio-Setup-1.8.28.exe
-sha512: gbNzHDY+0y+ka2oFTzFwGKsRpjiuwYaFbWfEIw11RnKjcilBxOEWwroxjF0xVhzeO9Q8vZF19Af52ReM8vjTFw==
-releaseDate: '2026-12-27T19:26:49.900Z'
+  - url: FrontRowStudio-Setup-1.8.31.exe
+    sha512: ZRfxwVS1cqr6Er2akaP2lMi866xLqT4EcMI9yYza1VqFru3rivXROPFx1ESujqFe7zonru/Fro7/dM3XADPq1Q==
+    size: 90846443
+path: FrontRowStudio-Setup-1.8.31.exe
+sha512: ZRfxwVS1cqr6Er2akaP2lMi866xLqT4EcMI9yYza1VqFru3rivXROPFx1ESujqFe7zonru/Fro7/dM3XADPq1Q==
+releaseDate: '2026-12-27T19:47:28.321Z'
