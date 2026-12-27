@@ -1,0 +1,5 @@
+Front Row Studio OS v1.8.14
+- Real Full-Channel Broadcast Hardware Faders (ProBroadcastFader): sculpted anodized metallic concave caps with illuminated center indicator lines, machined faceplate dB scale ticks, golden 0.0 dB Unity detent, smooth pointer drag, mouse-wheel fine trim (Shift = micro trim), and double-click snap to 0.0 dB Unity
+- Big Full-Channel 28-Segment Calibrated LED VU Meters (ProBroadcastVuMeter) with live peak-hold segments and red CLIP overload LEDs beside EVERY channel fader and EVERY bus fader
+- Behringer FLOW 8 Complete USB-MIDI Remote Mixer & Live VUs: full-height faders + 28-segment VUs across all 7 input channels AND all 5 output busses (MAIN L/R stereo VUs + live computed send-sum VUs on MON 1, MON 2, FX 1, and FX 2), plus sculpted faders in 4-Band Channel EQ and 9-Band Bus GEQ
+- Blackmagic ATEM Fairlight Audio Mixer & Standalone Audio Console: full-height sculpted faders with exact Fairlight dB scale (+6 to -∞) + wide dual-bar 28-segment stereo LED VU meters across all 10 input strips and the pinned Master Program Bus
