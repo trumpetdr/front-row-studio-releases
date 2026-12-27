@@ -1,0 +1,5 @@
+Front Row Studio OS v1.8.7 — Broadcast Titler Pro Factory Defaults & 1-Click Reset:
+- Explicit broadcast-safe factory default position & 100% scale saved for ALL 10 standard graphics (Stills #1-#10: Amanda L3, Guest 1 L3, Title Card, Guest 2 L3, Live URL, Topic Bar, Quote Card, Web Insert, Image Insert, Corner Logo Bug).
+- Front-and-center "Reset to Default Pos" button above the live preview monitor (lights up amber whenever a graphic has been moved or resized — 1 click snaps BOTH graphic & logo back to exact original broadcast position & 100% size while keeping your text & images).
+- 1-click "Factory Default" button to restore the active graphic's full original template, layout & colors (auto-filled with your active show episode & guest names).
+- 1-click "Default All" button in the Media Pool header & Position tab to snap all 10 standard graphics back to default positions at once.
