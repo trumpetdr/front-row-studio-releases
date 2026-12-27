@@ -1,1 +1,5 @@
-Front Row Studio OS v1.8.20 — 5,000 Broadcast DDR Clip Server (FRONT ROW DDR-1) with Direct Dropbox Cloud API v2, Amanda Studio 10-Folder Tree, Fast Direct Dropbox Upload + Show PC Cloud Download with Live Progress, CNC Recessed Transport Keys, 16:9 Stage Monitor with Safe Guides & HDMI 4 Stereo VU Bars, Glowing SMPTE Countdown w/ 5s Red End Warning, and 6 Instant Broadcast Hot-Fire Pads.
+Front Row Studio OS v1.8.22
+
+- 1-Click Permanent Dropbox OAuth (127.0.0.1 loopback + auto-syncs permanent never-expiring refresh token to both Producer PC & Amanda Show PC)
+- Automatic discovery & 1-click safe integration of Amanda's existing Dropbox clips into /FrontRow_Studio/01_Show_Clips_Playback
+- 0,000 EVS/Mira-class FRONT ROW DDR-1 PRO broadcast video server: live streaming stage monitor, click-to-scrub timeline, Mark IN/OUT, frame-accurate Jog/Shuttle (-1f/+1f/-5s/+5s), Varispeed (0.5x-2x), Audio Quick-Ducker (-12dB VO/-6dB/0dB), Rundown Playlist Auto-Advance, Live CNC-milled ATEM Switcher bus, and 1-Click Open on Screen 2 pop-out
