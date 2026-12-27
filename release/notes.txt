@@ -1,9 +1,6 @@
-Front Row Studio OS v1.8.25
-
-- Fixed Show PC Stop/Pause/Play bug (global const v SyntaxError in WebPresenterWindow) so stopping/pausing from Producer immediately stops & silences Show PC HDMI 4
-- Eliminated double-audio echo by keeping Producer preview muted while receiving clean Show PC WebRTC mixed audio
-- Made 16:9 Stage Video Monitor much larger with clickable Play/Pause/Stop controls right on the video
-- Hot-Fire Pads now toggle cleanly: tap once to dissolve in (ATEM AUTO), tap again to dissolve back out to Cam 1, tap again to dissolve back in
-- Made Queue and Vault delete (✕) 0ms instant with optimistic state (zero jank or snap-back)
-- Updated proper broadcast input names everywhere (Cam 1 Amanda, Cam 2 Guest, Cam 3 Wide, Playback Server)
-- Upgraded Mic 1-3 VU meters with snappy Broadcast PPM peak+RMS ballistics and peak-hold LED caps
+Front Row Studio OS v1.8.27:
+- Big Broadcast Dropbox Folder Archive (pinned Women's Lead 26 & whole Amanda folder, breadcrumbs, large 2-col subfolder cards, live search)
+- Real 16:9 Dropbox Video Preview Thumbnails on every clip card
+- Fixed 5-second audio repeat / pop-out window duplicate WebRTC audio loop
+- Solid continuous Camera 1-4 VU bars (no speckles, no bouncing white peak ball) calibrated 1:1 to ATEM Fairlight dBFS
+- Auto ATEM hardware source naming on boot & Show Info save (Amanda, Guest 1 / Guest Name, Web / Guest 2, Playback)
