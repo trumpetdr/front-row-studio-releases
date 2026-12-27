@@ -1,6 +1,9 @@
-Front Row Studio OS v1.8.24
+Front Row Studio OS v1.8.25
 
-- Live Show PC Clip Server playback audio now mixes directly into the WebRTC Producer Monitor audio stream (combined cleanly with FLOW 8 mics — works on every tab, Pop-Out window, LAN, Tailscale, & Cloud Relay!)
-- Locked Stage Preview Monitor strictly to 16:9 aspect-video even when empty + broadcast telemetry card beside it
-- Added Play (▶), Pause (⏸), and Stop (■) controls directly on every clip row in both Vault and Rundown Playlist
-- Fixed X-out (✕) on Vault clips so removed clips disappear immediately in 0ms and never auto-reload via Auto-Pull (with 1-click Restore Hidden button)
+- Fixed Show PC Stop/Pause/Play bug (global const v SyntaxError in WebPresenterWindow) so stopping/pausing from Producer immediately stops & silences Show PC HDMI 4
+- Eliminated double-audio echo by keeping Producer preview muted while receiving clean Show PC WebRTC mixed audio
+- Made 16:9 Stage Video Monitor much larger with clickable Play/Pause/Stop controls right on the video
+- Hot-Fire Pads now toggle cleanly: tap once to dissolve in (ATEM AUTO), tap again to dissolve back out to Cam 1, tap again to dissolve back in
+- Made Queue and Vault delete (✕) 0ms instant with optimistic state (zero jank or snap-back)
+- Updated proper broadcast input names everywhere (Cam 1 Amanda, Cam 2 Guest, Cam 3 Wide, Playback Server)
+- Upgraded Mic 1-3 VU meters with snappy Broadcast PPM peak+RMS ballistics and peak-hold LED caps
