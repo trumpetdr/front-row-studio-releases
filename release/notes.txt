@@ -1,0 +1,4 @@
+Front Row Studio OS v1.8.10
+- Producer Dual-Mono Center Sum (MONO CTR) enabled by default with 1-click MONO / ST toggle so single-sided mono mics center cleanly into both speakers
+- Full Blackmagic ATEM Fairlight Audio Mixer inside ATEM Management + 1-click "ATEM Audio" shortcut in top bar (all 10 channels, live dBFS meters, 6-band parametric EQ, Expander/Gate/Compressor/Limiter, Frame Delay, Mic/Line, Master & Headphones)
+- Complete Behringer FLOW 8 USB-MIDI Remote Mixer + 1-click "FLOW 8" shortcut in top bar (all 7 channels, 4-band EQ, Low Cut HPF, Compressor, +48V Phantom, 5 busses with 9-band GEQ & Limiter, Aux/FX Sends Matrix, Dual 16-preset FX Engines, Global FX Mute, Tap Tempo, Snapshots 1-15, and Push All to Hardware)
