@@ -1,1 +1,1 @@
-v1.8.32 — Redesigned broadcast vector SVG Pause/Play/Stop transport keys across Clip Server + true frame-accurate pause and resume from exact paused frame on Show PC HDMI 4 & Producer monitor.
+v1.8.33 — Instant Dropbox folder browsing (<150ms), 100x slimmer coalesced WebRTC state broadcasts (eliminates Producer freezes), and anti-collision H.264 studio video lock.
