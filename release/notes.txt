@@ -1,1 +1,3 @@
-v1.8.33 — Instant Dropbox folder browsing (<150ms), 100x slimmer coalesced WebRTC state broadcasts (eliminates Producer freezes), and anti-collision H.264 studio video lock.
+## Front Row Studio OS v1.8.34
+- Fixed Producer video clip playback audio (always-on Host WebAudio mix bus + DOM-attached hidden `<video>` decoder + silent destination pull + optional Local Audition toggle).
+- Fixed Full Dropbox folder/video listing (fixed false Team Space Path-Root rejection, never skips direct video files, 20,000-entry scan + parallel server-side video search fallback, per-peer P2P cache deduplication, credential switch cache reset, and instant Full-Dropbox server-side Search).
