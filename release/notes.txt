@@ -1,0 +1,6 @@
+Front Row Studio OS v1.8.8 — Stream Deck Overhaul & Multi-Window Sync Fix:
+- Fixed Stream Deck USB HID multi-window collision: popped-out Titler, Wall TV, and Multiview windows no longer claim USB HID or double-fire key presses.
+- Fixed LCD icon desync on page switches by committing key/strip visual hashes only after USB HID transfer completes.
+- Matched Stream Deck key colors 1:1 with Master Console smoked polycarbonate idle caps vs vibrant Red/Green/Amber active tally states and high-contrast badges.
+- Synced Camera keys live with ATEM custom Input Labels and added DSK 1, DSK 2, and FTB keys on MK.2 & XL.
+- Fixed Stream Deck XL multi-page menu switching (MAIN / AUDIO / CAMERAS / LIGHTS) and added Stream Deck Neo & MK.2 Rev 2 PID support.
