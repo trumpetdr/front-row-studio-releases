@@ -1,3 +1,6 @@
-## Front Row Studio OS v1.8.34
-- Fixed Producer video clip playback audio (always-on Host WebAudio mix bus + DOM-attached hidden `<video>` decoder + silent destination pull + optional Local Audition toggle).
-- Fixed Full Dropbox folder/video listing (fixed false Team Space Path-Root rejection, never skips direct video files, 20,000-entry scan + parallel server-side video search fallback, per-peer P2P cache deduplication, credential switch cache reset, and instant Full-Dropbox server-side Search).
+Front Row Studio OS v1.8.37
+- Browse-only Dropbox Cloud Explorer: zero auto-syncing, zero background downloads, zero touches to your local Dropbox Desktop folder
+- Targets Southpaw Media Team Folder -> Amanda -> Front Row Podcast Production Elements with Team Space header (never creates folders in /David Richards)
+- Dedicated Show PC local playback folder: FrontRowStudio_Local\Playback_Clips (never Desktop, never Dropbox)
+- Real 16:9 Dropbox video preview thumbnails & live Stage Monitor video/audio via signed Dropbox HTTPS CDN links (works over Cloud P2P!)
+- Producer video playback audio fixed (Host stereo mix + AudioBuffer fallback + Producer headphones auto-fallback to selected monitor device)
