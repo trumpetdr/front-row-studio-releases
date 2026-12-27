@@ -1,5 +1,5 @@
-Front Row Studio OS v1.8.22
+Front Row Studio OS v1.8.23
 
-- 1-Click Permanent Dropbox OAuth (127.0.0.1 loopback + auto-syncs permanent never-expiring refresh token to both Producer PC & Amanda Show PC)
-- Automatic discovery & 1-click safe integration of Amanda's existing Dropbox clips into /FrontRow_Studio/01_Show_Clips_Playback
-- 0,000 EVS/Mira-class FRONT ROW DDR-1 PRO broadcast video server: live streaming stage monitor, click-to-scrub timeline, Mark IN/OUT, frame-accurate Jog/Shuttle (-1f/+1f/-5s/+5s), Varispeed (0.5x-2x), Audio Quick-Ducker (-12dB VO/-6dB/0dB), Rundown Playlist Auto-Advance, Live CNC-milled ATEM Switcher bus, and 1-Click Open on Screen 2 pop-out
+- Fixed Show PC HDMI 4 clip playback audio (Windows WASAPI setSinkId bound BEFORE loading video src + live HDMI output device telemetry)
+- Added synchronized Producer Monitor Audio (default ON on Producer PC with 1-click toggle) so you hear clip playback immediately in your speakers/headphones
+- Uses your EXISTING Dropbox folders directly (zero duplicate /FrontRow_Studio folder creation or copying!) with 1-click Existing Dropbox Folders picker
