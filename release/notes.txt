@@ -1,6 +1,4 @@
-Front Row Studio OS v1.8.27:
-- Big Broadcast Dropbox Folder Archive (pinned Women's Lead 26 & whole Amanda folder, breadcrumbs, large 2-col subfolder cards, live search)
-- Real 16:9 Dropbox Video Preview Thumbnails on every clip card
-- Fixed 5-second audio repeat / pop-out window duplicate WebRTC audio loop
-- Solid continuous Camera 1-4 VU bars (no speckles, no bouncing white peak ball) calibrated 1:1 to ATEM Fairlight dBFS
-- Auto ATEM hardware source naming on boot & Show Info save (Amanda, Guest 1 / Guest Name, Web / Guest 2, Playback)
+Front Row Studio OS v1.8.28:
+- Automatic Dropbox Business / Team Space root unlock (Dropbox-API-Path-Root + include_mounted_folders)
+- Resilient top-level folder listing so clicking All Dropbox always shows every root folder
+- Automatic filter/search reset on folder open + 1-click Restore Hidden Clips button
