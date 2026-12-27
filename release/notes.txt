@@ -1,5 +1,6 @@
-Front Row Studio OS v1.8.23
+Front Row Studio OS v1.8.24
 
-- Fixed Show PC HDMI 4 clip playback audio (Windows WASAPI setSinkId bound BEFORE loading video src + live HDMI output device telemetry)
-- Added synchronized Producer Monitor Audio (default ON on Producer PC with 1-click toggle) so you hear clip playback immediately in your speakers/headphones
-- Uses your EXISTING Dropbox folders directly (zero duplicate /FrontRow_Studio folder creation or copying!) with 1-click Existing Dropbox Folders picker
+- Live Show PC Clip Server playback audio now mixes directly into the WebRTC Producer Monitor audio stream (combined cleanly with FLOW 8 mics — works on every tab, Pop-Out window, LAN, Tailscale, & Cloud Relay!)
+- Locked Stage Preview Monitor strictly to 16:9 aspect-video even when empty + broadcast telemetry card beside it
+- Added Play (▶), Pause (⏸), and Stop (■) controls directly on every clip row in both Vault and Rundown Playlist
+- Fixed X-out (✕) on Vault clips so removed clips disappear immediately in 0ms and never auto-reload via Auto-Pull (with 1-click Restore Hidden button)
