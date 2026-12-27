@@ -1,0 +1,6 @@
+Front Row Studio OS v1.8.15
+- Zero-Click Turnkey Show PC Audio: Studio Host now strictly auto-selects Behringer FLOW 8 USB FIRST on boot (never hijacked by ATEM alphabetical ordering or WebRTC attachMediaStream) AND automatically starts the 24-Bit Digital Audio Bridge (FLOW 8 USB -> ATEM HDMI) with zero clicks required on Amanda's Show PC
+- Fixed Chromium Windows WASAPI Silent VU Meter Bug: added silent GainNode(0) pull sink + hidden muted <audio> pump + 3-tier getUserMedia fallback in RealAudioMeterEngine so FLOW 8 live PCM VUs never flatline at 0
+- Fixed Producer FLOW 8 VU Wipe Bug: incoming STATE snapshots (including ATEM Fairlight updates) no longer overwrite live FLOW 8 channel & master VU levels streamed over the fast-lane
+- Fixed ATEM Fairlight Input VUs & Keepalive: FMLv parser now includes pre-fader inputLeftLevel/inputRightLevel (just like Blackmagic ATEM Software Control, so live audio shows on HDMI 1-8 & Mic 1-2 even before turning a channel ON) and renews startFairlightMixerSendLevels() every 25 seconds
+- Added Producer Remote Show PC USB & Digital Bridge Control Strip inside the FLOW 8 Mixer header so the Producer can see the exact Show PC FLOW 8 USB device, switch pairs remotely, toggle Stereo Mix / ISO Split, start/stop the Digital Bridge, or fire TEST -> HDMI right from the Producer chair
