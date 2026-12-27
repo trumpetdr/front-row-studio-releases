@@ -1,0 +1,5 @@
+Front Row Studio OS v1.8.12
+- Broadcast Video Transport Engine: Hardware H.264 GPU priority (NVENC/QSV/AMF), closed-loop BBR latency-locked bitrate pacer, dedicated unreliable fast-lane telemetry channel, W3C jitterBufferTarget lock, Electron anti-background-throttling + powerSaveBlocker, 4 hot-switchable profiles, and live Transport HUD
+- Live Behringer FLOW 8 Hardware VU Meters: up to 10 discrete USB Studio Mode channels + Main Stereo L/R streamed live over fast-lane to Producer PC with calibrated LED VU bars beside every fader
+- Side-by-Side Dual Audio Mixers: open Behringer FLOW 8 (left) and Blackmagic ATEM Fairlight Audio Mixer (right) simultaneously with a draggable split bar, plus independent Pop Out windows for multi-monitor setups
+- Hardened 24-Bit Digital Audio Bridge (FLOW 8 USB -> ATEM HDMI Audio) with 1-click TEST -> HDMI verification chime
