@@ -1,0 +1,4 @@
+Front Row Studio OS v1.8.13
+- Digital Audio Bridge ISO Dual-Mono Split: toggle between Stereo Mix (3 Mics + Playback) and ISO Dual-Mono Split (FLOW 8 USB Ch 1 -> ATEM HDMI 4 Left, Ch 2 -> ATEM HDMI 4 Right) with automatic ATEM HDMI 4 Dual-Mono & Clean Patch routing
+- 1-Click "HDMI 4 Digital Patch" in ATEM Fairlight Audio Mixer: mutes camera scratch mics (HDMI 1-3) and analog Mic 1-2 while locking HDMI 4 Always-ON at 0.0 dB
+- Live Per-Mic FLOW 8 USB VU Meters directly on Camera 1 (M1), Camera 2 (M2), Camera 3 (M3), and Camera 4 (PB/HDMI 4) Broadcast Multiview Wall tiles, with a 1-click "Mic VUs ON/OFF" toolbar toggle
