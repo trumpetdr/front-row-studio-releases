@@ -1,0 +1,6 @@
+Front Row Studio OS v1.8.4 — Performance, Titler DSK 2 & Switcher Ergonomics:
+- Zero-lag 60fps Broadcast Titler selection & drag/resize (RAF-coalesced drag engine, memoized per-slot thumbnails, debounced localStorage).
+- Full independent DSK 2 support on Broadcast Titler Pro: TAKE ON AIR (DSK 2) + Auto Fade DSK 2 alongside MP1/DSK 1 and Clear All.
+- Enlarged full-width 16:9 Media Pool preview cards with clean mouse-wheel scrolling (no gray Windows scrollbar).
+- Rock-steady Broadcast Show Timer (zero jumping in Standby, monotonic SMPTE, single-pass GPU glow) + instant 0ms optimistic button reactions across Switcher, DSK 1/2, and Talkback.
+- Tightened Production Switcher MIX/DIP bay, lifted ATEM Hardware Keys higher, and enlarged Show Macros & GFX into big readable broadcast shotbox buttons.
