@@ -1,0 +1,8 @@
+version: 1.8.9
+files:
+  - url: FrontRowStudio-Setup-1.8.9.exe
+    sha512: aOs1k5lQPVD61FRNtn5GJxOJ2YDboT95hcaruT5EuVshT03OezuZ+C2BZiZPt1DI+o2FrYj34se2iggVFwr+xA==
+    size: 90754030
+path: FrontRowStudio-Setup-1.8.9.exe
+sha512: aOs1k5lQPVD61FRNtn5GJxOJ2YDboT95hcaruT5EuVshT03OezuZ+C2BZiZPt1DI+o2FrYj34se2iggVFwr+xA==
+releaseDate: '2026-12-27T01:34:46.109Z'

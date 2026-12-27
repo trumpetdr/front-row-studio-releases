@@ -1,0 +1,5 @@
+Front Row Studio OS v1.8.9 — Remote Producer ATEM SSD File Streaming & Incoming Studio Audio Return Fix:
+- Producer ATEM Management SSD Explorer: -> Desktop, Drag to Desktop, Save..., Stage to Drag, and Show Local now stream files and folders directly onto the Producer's OWN PC (over both cross-network Cloud P2P and Direct-IP LAN/Tailscale), never saving onto the Show Computer's Desktop.
+- Show Local and ON THIS PC badges on the Producer PC now check only the Producer PC's own Desktop and staging folder and open Explorer on the Producer PC.
+- Fixed Producer incoming Studio Host audio return silence on Windows: applies speaker setSinkId before attaching the WebRTC stream, separates 0ms volume/mute controls from stream teardown, adds a 1.5s playback watchdog, and highlights MUTED clearly when muted.
+- Hardened Studio Host audio capture: bypasses WebAudio completely at 0ms sync delay, uses native WASAPI sample rate when delay > 0ms, and awaits AudioContext.resume() with automatic direct-track fallback.
