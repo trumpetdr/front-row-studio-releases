@@ -1,4 +1,4 @@
-Front Row Studio OS v1.8.39
-- Replaced tiny Monitor volume knob with a large, glowing Monitor Volume Bar + bold % readout + LOW/MUTED warning + 1-click SET 85% button
-- Auto-clears revoked/expired Dropbox refresh tokens (preserving App Key) with a prominent 1-Click Reconnect Dropbox card right in the Dropbox browser
-- Clip Server 16:9 Stage Monitor now automatically falls back to live Show PC ATEM Program video if direct clip stream is unavailable (never stays blank!)
+Front Row Studio OS v1.8.40
+- Cleaned up Blackmagic ATEM Management SSD FTP Explorer: browse-only with zero automatic transfers on open or record-stop
+- Fixed opening ATEM SSD drives/subfolders with spaces (step-by-step CWD fallback + never locks browsing)
+- Isolated drag-to-Desktop strictly onto the ⋮⋮ grip handle when dropped outside the window (clicking any folder always opens cleanly)
