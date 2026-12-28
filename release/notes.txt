@@ -1,3 +1,4 @@
-Front Row Studio OS v1.8.38
-- Dedicated always-mounted Producer Headphones Clip Audio Bus (binds to selected Monitor Headphones via setSinkId before loading, works across all tabs & Screen 2 pop-outs, unaffected by live FLOW 8 mic levels, zero echo!)
-- Full CORS Range/OPTIONS headers on Show PC /api/media-clip/:id + automatic Dropbox search fallback for previously pulled clips
+Front Row Studio OS v1.8.39
+- Replaced tiny Monitor volume knob with a large, glowing Monitor Volume Bar + bold % readout + LOW/MUTED warning + 1-click SET 85% button
+- Auto-clears revoked/expired Dropbox refresh tokens (preserving App Key) with a prominent 1-Click Reconnect Dropbox card right in the Dropbox browser
+- Clip Server 16:9 Stage Monitor now automatically falls back to live Show PC ATEM Program video if direct clip stream is unavailable (never stays blank!)
