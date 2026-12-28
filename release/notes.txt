@@ -1,6 +1,3 @@
-Front Row Studio OS v1.8.37
-- Browse-only Dropbox Cloud Explorer: zero auto-syncing, zero background downloads, zero touches to your local Dropbox Desktop folder
-- Targets Southpaw Media Team Folder -> Amanda -> Front Row Podcast Production Elements with Team Space header (never creates folders in /David Richards)
-- Dedicated Show PC local playback folder: FrontRowStudio_Local\Playback_Clips (never Desktop, never Dropbox)
-- Real 16:9 Dropbox video preview thumbnails & live Stage Monitor video/audio via signed Dropbox HTTPS CDN links (works over Cloud P2P!)
-- Producer video playback audio fixed (Host stereo mix + AudioBuffer fallback + Producer headphones auto-fallback to selected monitor device)
+Front Row Studio OS v1.8.38
+- Dedicated always-mounted Producer Headphones Clip Audio Bus (binds to selected Monitor Headphones via setSinkId before loading, works across all tabs & Screen 2 pop-outs, unaffected by live FLOW 8 mic levels, zero echo!)
+- Full CORS Range/OPTIONS headers on Show PC /api/media-clip/:id + automatic Dropbox search fallback for previously pulled clips
